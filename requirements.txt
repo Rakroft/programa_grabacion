@@ -2,3 +2,5 @@ mss
 numpy
 opencv-python
 pynput
+PyAudioWPatch
+imageio-ffmpeg
